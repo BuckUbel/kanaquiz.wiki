@@ -1,1 +1,1 @@
-[Ideas](https://github.com/BuckUbel/kanaquiz/wiki/Ideas)
+## [Ideas](https://github.com/BuckUbel/kanaquiz/wiki/Ideas)
