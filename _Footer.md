@@ -1,1 +1,1 @@
-Test Footer
+[Ideas](https://github.com/BuckUbel/kanaquiz/wiki/Ideas)
