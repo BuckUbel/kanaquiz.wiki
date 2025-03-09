@@ -29,3 +29,9 @@ I want to note some of my ideas for this project. Some will be unnormal crazy, o
 >  - compare current knowledge state for selection for together-games
 
 - export/import user data for changing device
+
+- wide-screen background scrolling of random kanas
+>  - light grey on dark ground
+>  - rainbow colored
+>  - use it for loading screen, with a changed z-index
+>  - use the chars as visible mask, so other background effects are possible
